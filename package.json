@@ -1,0 +1,19 @@
+{
+  "name": "crud-api",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/joelans/crud-api#readme",
+  "bugs": {
+    "url": "https://github.com/joelans/crud-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joelans/crud-api.git"
+  },
+  "author": "joelans",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
